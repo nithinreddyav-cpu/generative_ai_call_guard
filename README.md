@@ -1,7 +1,7 @@
 # 🎧 Generative AI Voice Call Guard
 ### Deepfake Voice Detection System using Artificial Intelligence
 
-A smart AI-powered system that detects whether a voice is *REAL* or *AI-generated*, helping users stay protected from deepfake scam calls and voice spoofing attacks.
+A smart AI-powered system that detects whether a voice is REAL or AI-generated, helping users stay protected from deepfake scam calls and voice spoofing attacks.
 
 ---
 
