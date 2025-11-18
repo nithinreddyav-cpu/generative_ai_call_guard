@@ -6,7 +6,7 @@ A smart AI-powered system that detects whether a voice is REAL or AI-generated, 
 ---
 
 ## 🚀 Features
-- 🎙 Detect *AI-generated* vs *Real human voice*
+- 🎙 Detect AI-generated vs Real human voice
 - 📁 Upload audio (WAV / MP3)
 - ⚡ Instant analysis with probability score
 - 🧠 Deep learning audio classifier
@@ -17,7 +17,7 @@ A smart AI-powered system that detects whether a voice is REAL or AI-generated, 
 
 ## 🧠 How It Works
 1. User uploads an audio file  
-2. System converts it to *Mel Spectrogram*
+2. System converts it to Mel Spectrogram
 3. Deep learning model analyzes frequency patterns
 4. AI predicts whether the audio is:
    - ✔ Real human voice  
@@ -102,7 +102,7 @@ frontend/index.html
 ---
 
 ## 👨‍💻 Author
-### *AV Nithin Reddy*
+### AV Nithin Reddy
 Generative AI • Deep Learning • ML Engineer
 
 ---
